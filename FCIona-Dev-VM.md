@@ -7,7 +7,7 @@ The base of the VM is:
 * XOrg
 * Budgie (the DE)
 * LightDM (the Display Manager)
-* lightdm-webkit2-greeter (The greeter/locker)
+* lightdm-webkit2-greeter (The greeter/locker, installed from the Copr repo)
 
 As for preinstalled software:
 * FireFox
@@ -27,7 +27,10 @@ $ qemu-img create -f qcow2 FCI.qcow2 64G
 ```bash
 remote-viewer spice+unix:///tmp/vm_spice.socket
 ```
+Finally, sprinkle on some visual tweaks, desktop background, settings and...
 
 **And that's it!**
+You should have something that looks like this:
+![](https://i.imgur.com/CSMNJpu.png)
 
 As an aside, a pre-built VM image may come out soon, but it'll be remotely hosted and quite large (>15GB).

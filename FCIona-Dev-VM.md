@@ -13,6 +13,8 @@ As for preinstalled software:
 * FireFox
 * Kodi
 * Standard GNOME apps (Nautilus, GNOME Terminal, etc)
+* Arc Theme
+* Paper Icons
 * Iona Modules (Stuff in this repo!)
 
 It's that simple! For running the VM, we use QEMU-KVM with the following command:
